@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="420" viewBox="0 0 1400 420">
+<rect width="1400" height="420" fill="#f6f8fb"/>
+<text x="70" y="62" font-family="Arial" font-size="30" font-weight="700" fill="#102a43">Retail Sales Analytics Workflow</text>
+<text x="70" y="96" font-family="Arial" font-size="17" fill="#52606d">Documentation-based illustration of the end-to-end process</text>
+<g font-family="Arial" text-anchor="middle">
+<g transform="translate(70 155)"><rect width="210" height="150" rx="18" fill="#d9eaf7" stroke="#2f80ed" stroke-width="2"/><text x="105" y="50" font-size="20" font-weight="700" fill="#102a43">1. Raw data</text><text x="105" y="83" font-size="15" fill="#334e68">Sales, products,</text><text x="105" y="106" font-size="15" fill="#334e68">customers, people,</text><text x="105" y="129" font-size="15" fill="#334e68">locations</text></g>
+<g transform="translate(330 155)"><rect width="210" height="150" rx="18" fill="#e4f6e8" stroke="#27ae60" stroke-width="2"/><text x="105" y="50" font-size="20" font-weight="700" fill="#102a43">2. Clean</text><text x="105" y="83" font-size="15" fill="#334e68">Power Query,</text><text x="105" y="106" font-size="15" fill="#334e68">types, blanks,</text><text x="105" y="129" font-size="15" fill="#334e68">duplicates</text></g>
+<g transform="translate(590 155)"><rect width="210" height="150" rx="18" fill="#fff1d6" stroke="#f2994a" stroke-width="2"/><text x="105" y="50" font-size="20" font-weight="700" fill="#102a43">3. Model</text><text x="105" y="83" font-size="15" fill="#334e68">Keys, relationships,</text><text x="105" y="106" font-size="15" fill="#334e68">Power Pivot,</text><text x="105" y="129" font-size="15" fill="#334e68">DAX measures</text></g>
+<g transform="translate(850 155)"><rect width="210" height="150" rx="18" fill="#f0e6ff" stroke="#9b51e0" stroke-width="2"/><text x="105" y="50" font-size="20" font-weight="700" fill="#102a43">4. Analyse</text><text x="105" y="83" font-size="15" fill="#334e68">Categories, regions,</text><text x="105" y="106" font-size="15" fill="#334e68">time, representatives,</text><text x="105" y="129" font-size="15" fill="#334e68">KPIs</text></g>
+<g transform="translate(1110 155)"><rect width="210" height="150" rx="18" fill="#ffe3e3" stroke="#eb5757" stroke-width="2"/><text x="105" y="50" font-size="20" font-weight="700" fill="#102a43">5. Communicate</text><text x="105" y="83" font-size="15" fill="#334e68">PivotTables, charts,</text><text x="105" y="106" font-size="15" fill="#334e68">slicers, dashboard,</text><text x="105" y="129" font-size="15" fill="#334e68">decisions</text></g>
+</g>
+<g stroke="#829ab1" stroke-width="3" fill="none"><path d="M285 230h38"/><path d="M545 230h38"/><path d="M805 230h38"/><path d="M1065 230h38"/></g>
+<g fill="#829ab1"><path d="M323 230l-12-8v16z"/><path d="M583 230l-12-8v16z"/><path d="M843 230l-12-8v16z"/><path d="M1103 230l-12-8v16z"/></g>
+</svg>
