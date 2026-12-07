@@ -1,0 +1,5 @@
+# Temporary office previews
+*.xlsx.html
+*.tmp
+.DS_Store
+Thumbs.db
