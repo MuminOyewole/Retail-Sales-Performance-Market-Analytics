@@ -191,7 +191,7 @@ The illustrative analysis also explores differences in regional revenue contribu
 
 **Mutalib Mumin Oyewole**
 
-Aspiring Data Analyst | Business Intelligence Enthusiast
+Aspiring Data Analyst 
 
 I am passionate about using data analytics to uncover insights, solve business problems, and support informed decision-making.
 
